@@ -225,7 +225,7 @@ st.caption("Future Energy Scenarios (FES) 2025 — electricity-only decision-sup
 # =========================
 # FILE PATH
 # =========================
-FILE_PATH = Path(__file__).parent / "data" / "Original-Workbook.xlsx"
+FILE_PATH = Path(__file__).parent / "Original-Workbook.xlsx"
 
 # =========================
 # HELPERS
