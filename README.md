@@ -28,7 +28,7 @@ openpyxl — reading the FES Excel workbook
 Running it locally
 Clone the repository:
 bash
-   git clone https://github.com/YOUR-USERNAME/power-systems-dashboard.git
+   git clone https://github.com/VaneezaMalik/Power-Analytics-Dashboard.git
    cd power-systems-dashboard
 (Recommended) create and activate a virtual environment:
 bash
